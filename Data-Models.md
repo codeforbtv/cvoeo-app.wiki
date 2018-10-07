@@ -91,9 +91,9 @@
 | MilestoneTemplate |                    |               |           |                             |                        |                                                          |
 |                   | id                 | string        | yes       |                             |                        |                                                          |
 |                   | name               | string        | yes       |                             |                        |                                                          |
-|                   | descriptoin        | string        | no        |                             |                        |                                                          |
+|                   | description        | string        | no        |                             |                        |                                                          |
 |                   |                    |               |           |                             |                        |                                                          |
 | GoalTemplate      |                    |               |           |                             |                        |                                                          |
 |                   | id                 | string        | yes       |                             |                        |                                                          |
 |                   | name               | string        | yes       |                             |                        |                                                          |
-|                   | descriptoin        | string        | no        |                             |                        |                                                          |
+|                   | description        | string        | no        |                             |                        |                                                          |
